@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Tic-Tac-Toe</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>TIC <span class="accent-x">TAC</span> <span class="accent-o">TOE</span></h1>
+            <div class="mode-selector">
+                <button id="btn-pvp" class="active">Player vs Player</button>
+                <button id="btn-pvc">Player vs Computer</button>
+            </div>
+            <div class="scoreboard">
+                <div class="score-card x-score">
+                    <div class="label">Player X</div>
+                    <div class="score" id="score-x">0</div>
+                </div>
+                <div class="score-card ties">
+                    <div class="label">Ties</div>
+                    <div class="score" id="score-ties">0</div>
+                </div>
+                <div class="score-card o-score">
+                    <div class="label">Player O</div>
+                    <div class="score" id="score-o">0</div>
+                </div>
+            </div>
+            <div class="status" id="status-text">Player X's Turn</div>
+        </header>
+
+        <main>
+            <div class="board" id="board">
+                <div class="cell" data-index="0"></div>
+                <div class="cell" data-index="1"></div>
+                <div class="cell" data-index="2"></div>
+                <div class="cell" data-index="3"></div>
+                <div class="cell" data-index="4"></div>
+                <div class="cell" data-index="5"></div>
+                <div class="cell" data-index="6"></div>
+                <div class="cell" data-index="7"></div>
+                <div class="cell" data-index="8"></div>
+            </div>
+        </main>
+
+        <footer>
+            <button id="btn-restart" class="restart-btn">Restart Game</button>
+        </footer>
+    </div>
+    
+    <div id="modal" class="modal hidden">
+        <div class="modal-content">
+            <h2 id="modal-message">Player X Wins!</h2>
+            <button id="btn-play-again" class="restart-btn">Play Again</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
